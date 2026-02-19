@@ -59,7 +59,7 @@ To reproduce the full study:
 
 ``` bash
 git clone https://github.com/jth220/tfl-feature-overcrowding.git
-cd feature-overcrowding
+cd tfl-feature-overcrowding
 
 pip install -r requirements.txt
 python experiments/run_all.py
