@@ -1,0 +1,9 @@
+jupyter
+papermill
+nbformat
+pandas
+numpy
+scikit-learn
+pyarrow
+matplotlib
+pyyaml
